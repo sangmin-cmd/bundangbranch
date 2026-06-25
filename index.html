@@ -760,11 +760,14 @@
     .menu-toggle { display: block; }
 
     /* hero: drop the 100vh so no empty gap below content */
-    .hero { min-height: auto; padding: 110px 22px 56px; }
+    .hero { min-height: auto; padding: 110px 22px 56px; flex-direction: column; align-items: stretch; }
+    .hero-inner { max-width: 100%; }
+    .hero .eyebrow { font-size: 11.5px; letter-spacing: 1px; gap: 8px; flex-wrap: nowrap; white-space: nowrap; margin-bottom: 22px; }
+    .hero .eyebrow::before { width: 22px; flex-shrink: 0; }
     .hero h1 { margin-bottom: 22px; }
     .hero p.lead { margin-bottom: 14px; }
     .hero .access { margin-bottom: 30px; }
-    .hero-forum { margin-top: 36px; padding: 15px 17px; }
+    .hero-forum { margin-top: 32px; padding: 15px 17px; align-self: stretch; }
     .hero-actions { width: 100%; }
     .btn-primary, .btn-ghost { flex: 1; text-align: center; }
 
